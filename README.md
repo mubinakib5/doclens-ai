@@ -5,7 +5,7 @@ Ask questions about documents and trace every answer back to its source.
 ## Features
 - In-browser MiniLM sentence embeddings (384 dimensions)
 - Overlapping document chunks, cosine similarity, top-4 semantic retrieval
-- Groq Llama generation with source-number citations
+- Groq open-weight GPT-OSS generation with source-number citations
 - Editable fictional sample data and responsive accessible interface
 
 ## Run locally
